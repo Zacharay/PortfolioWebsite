@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Zachary Portfolio</title>
+</head>
+<body>
+    <header>
+        <nav>
+            <ul class="nav--list">
+                <li>
+                    <a href="">Home</a>
+                </li>
+                <li>
+                    <a href="">About</a>
+                </li>
+                <li>
+                    <a href="">Projects</a>
+                </li>
+                <li>
+                    <a href="">Contact</a>
+                </li>
+            </ul>
+        </nav>
+        <div class="header--container">
+            <div class="header--socials--container">
+                <a href="" class="social--link">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                        <path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.38.6.11.82-.26.82-.58v-2.17c-3.34.73-4.03-1.61-4.03-1.61-.55-1.39-1.34-1.76-1.34-1.76-1.1-.75.08-.74.08-.74 1.22.09 1.86 1.26 1.86 1.26 1.08 1.85 2.83 1.32 3.52 1.01.11-.79.42-1.32.76-1.62-2.67-.3-5.47-1.33-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.12-.3-.54-1.52.12-3.17 0 0 1.01-.32 3.3 1.23a11.5 11.5 0 0 1 6 0c2.29-1.55 3.3-1.23 3.3-1.23.66 1.65.24 2.87.12 3.17.77.84 1.24 1.91 1.24 3.22 0 4.61-2.8 5.63-5.48 5.93.43.37.81 1.1.81 2.22v3.29c0 .32.22.7.82.58C20.56 21.8 24 17.3 24 12c0-6.63-5.37-12-12-12z"/>
+                    </svg>
+            </a>
+            <a href="" class="social--link">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512" fill="currentColor">
+                <path d="M100.28 448H7.4V148.9h92.88zm-46.44-341a53.49 53.49 0 1 1 53.49-53.49 53.49 53.49 0 0 1-53.49 53.49zm394.34 341h-92.68V302.4c0-34.7-12.4-58.3-43.35-58.3-23.67 0-37.8 15.9-44 31.3-2.27 5.5-2.83 13.2-2.83 20.9V448h-92.68s1.24-241.1 0-266.1h92.68v37.7c12.3-19 34.3-46 83.44-46 60.9 0 106.6 39.8 106.6 125.4V448z"/>
+                </svg>      
+            </a> 
+            <a href="" class="social--link">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M23.5 6.2a2.8 2.8 0 0 0-1.9-1.9C19.7 4 12 4 12 4s-7.7 0-9.6.3A2.8 2.8 0 0 0 .5 6.2 29.4 29.4 0 0 0 0 12a29.4 29.4 0 0 0 .5 5.8 2.8 2.8 0 0 0 1.9 1.9C4.3 20 12 20 12 20s7.7 0 9.6-.3a2.8 2.8 0 0 0 1.9-1.9A29.4 29.4 0 0 0 24 12a29.4 29.4 0 0 0-.5-5.8zM10 15V9l5 3-5 3z"/>
+                </svg>
+            </a>
+
+            </div>
+            <h1>Hello, I’m <span class="text-accent">Zachary</span></h1>
+            <h2>Computer Science student & aspiring software engineer. I enjoy turning ideas into functional, elegant code.</h2>
+            <a class="button--primary" href="">Contact me</a>
+        </div>
+       
+    </header>
+<div class="wave-container">
+  <!-- Glow only above the wave -->
+  <svg class="wave-glow" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 100">
+    <defs>
+      <clipPath id="clipAbove">
+        <rect x="0" y="0" width="1440" height="80" />
+      </clipPath>
+    </defs>
+    <path fill="#20c997" d="M0,32 C480,96 960,0 1440,64 L1440,100 L0,100 Z" clip-path="url(#clipAbove)"></path>
+  </svg>
+
+  <!-- Main wave -->
+  <svg class="wave-main" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 100">
+    <path fill="#0a0f1f" d="M0,32 C480,96 960,0 1440,64 L1440,100 L0,100 Z"></path>
+  </svg>
+</div>
+
+
+
+
+    <main>
+        <section id="about">
+            <h1>About me</h1>
+            <div class="about--container">
+                <p>
+                   I’m a second-year Computer Science student at Gdańsk University of Technology, specializing in C++ development and project design with a focus on performance and clarity. Through competitive programming, I’ve strengthened my problem-solving abilities. I’m now looking to gain my first professional experience and explore new areas, including software development, graphics, and potentially deep learning
+                </p>
+                <div class="techstack--container">
+                    <div>C++</div>
+                    <div>C</div>
+                    <div>Algorithms</div>
+                    <div>OpenGL</div>
+                    <div>Linux</div>
+                    <div>Git</div>
+                    <div>Python</div>
+                    <div>ML</div>
+                    <div>PyTorch</div>
+                </div>
+            </div>
+        </section>
+        <section id="projects">
+            <h1>Projects</h1>
+            <div class="projects--container">
+                <div class="project--item">
+                    <img src="assets/images/project1.png" alt="" />
+                    <h3>Snake</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit fuga magni at adipisci eaque quas fugiat vero asperiores itaque eos quasi molestiae voluptatibus aliquid perspiciatis, dignissimos aperiam excepturi voluptas. Quod.</p>
+                </div>
+                <div class="project--item">
+                    <img src="assets/images/project1.png" alt="" />
+                    <h3>Particle Physics Simulator</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit fuga magni at adipisci eaque quas fugiat vero asperiores itaque eos quasi molestiae voluptatibus aliquid perspiciatis, dignissimos aperiam excepturi voluptas. Quod.</p>
+                </div>
+                <div class="project--item">
+                    <img src="assets/images/project1.png" alt="" />
+                    <h3>Snake</h3>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Velit fuga magni at adipisci eaque quas fugiat vero asperiores itaque eos quasi molestiae voluptatibus aliquid perspiciatis, dignissimos aperiam excepturi voluptas. Quod.</p>
+                </div>
+                <div class="project--item">
+                    <img src="assets/images/project1.png" alt="" />
+                    <h3>Snake</h3>
+                    <p>lorem40</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+</body>
+</html>

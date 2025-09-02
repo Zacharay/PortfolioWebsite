@@ -1,0 +1,214 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+:root{
+  --background-color:#0F172A;
+  --accent-color:#20c997;
+}
+
+html, body {
+    font-size:62.5%;
+    font-family: 'Montserrat',sans-serif;
+    color:#edfaf6;
+}
+body {
+  
+  background-color: var(--background-color);
+}
+header{
+  margin-bottom:6.4rem; 
+}
+h1{
+  font-size:6.4rem;
+  letter-spacing: 0.2rem;
+  font-weight:700;
+}
+h2{
+  font-size:2.4rem;
+  font-weight:500;
+  color:#edfaf6ce;
+}
+h3{
+  font-size:2.2rem;
+  font-weight: 500;
+}
+p{
+  font-size:2rem;
+  font-weight:400;
+  color:#edfaf6ce;
+  line-height: 1.5;
+}
+.text-accent{
+  color:var(--accent-color)
+}
+
+nav{
+  max-width:100rem;
+  margin: 0 auto;
+  padding:2.4rem;
+}
+
+.nav--list{
+  display:flex;
+  justify-content: end;
+  gap:3.2rem;
+  font-size:2rem;
+}
+.nav--list a{
+  font-weight:500;
+  transition: 0.2s ease-in-out;
+}
+.nav--list a:hover{
+  color:var(--accent-color);
+}
+.header--container{
+  max-width: 90rem;
+  margin:0 auto;
+  margin-top:12rem;
+}
+.header--socials--container
+{
+  display:flex;
+  gap:0.8rem;
+}
+.social--link svg{
+  color:#edfaf6;
+  width:2.8rem;
+  height:2.8rem;
+  transition: 0.2s ease-in-out;
+}
+.social--link svg:hover{
+  color:var(--accent-color);
+  transform: translateY(-10%);
+}
+img, picture, video, canvas, svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+a{
+  text-decoration: none;
+  color:inherit;
+}
+ul, ol {
+  list-style: none;
+}
+.button--primary{
+  font-size:2rem;
+  font-weight:700;
+  background-color:var(--accent-color);
+  width:fit-content;
+  border-radius: 2rem;
+  padding:1.6rem 3.2rem;
+  margin-top:2rem;
+  display:block;
+  transition: 0.2s ease-in-out;
+}
+.button--primary:hover{
+  transform: translateY(-5%) ;
+  
+}
+
+.wave-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+  transform: translateY(10px);
+}
+
+.wave-container {
+  position: relative;
+  width: 100%;
+  overflow: hidden;
+}
+
+.wave-glow {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  filter: blur(20px);
+  transform: translateY(15px);
+  z-index: 0;
+}
+
+.wave-main {
+  position: relative;
+  z-index: 1;
+  display: block;
+  margin-bottom: -2px; /* overlap section slightly to remove gap */
+}
+
+section{
+  max-width: 100rem;
+  margin:0 auto;
+  margin-bottom:12rem;
+  
+}
+#about h1{
+  text-align: center;
+}
+
+main  {
+  background-color: #0a0f1f; /* matches wave fill */
+  padding: 8rem 2rem;
+  margin-top: 0;
+}
+.about--container{
+  display:grid;
+  gap:3.2rem;
+  grid-template-columns: 1fr 1fr;
+  padding-top:3.2rem;
+}
+.techstack--container{
+  display:grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap:1rem;
+  align-items: center;
+  text-align: center;
+  
+}
+.techstack--container div{
+  background-color: var(--background-color);
+  font-size:2.8em;
+  font-weight: 900;
+  padding:2rem;
+  border-radius:1.2rem;
+  transition: 0.2s ease-in-out;
+}
+.techstack--container div:hover{
+  color:var(--accent-color);
+  transform: translateY(-10%) scale(105%) ;
+  cursor: pointer;
+}
+#projects h1{
+  text-align: center;
+  
+}
+.projects--container{
+  display:grid;
+  grid-template-columns: 1fr 1fr ;
+  gap:3.2rem;
+  padding-top:3.2rem;
+} 
+.project--item{
+  background-color: var(--background-color);
+  padding:2rem;
+  border-radius:1.2rem;
+} 
+.project--item img{
+  border-top-left-radius: 1.2rem;
+  border-top-right-radius: 1.2rem;
+}
+.project--item h3{
+  font-size:3.2rem;
+  font-weight: 700;
+  margin-top:1.6rem;
+  margin-bottom: 0.4rem;
+}
