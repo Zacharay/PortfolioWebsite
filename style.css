@@ -23,6 +23,7 @@ body {
 
 header {
   margin-bottom: 6.4rem;
+  padding:1.6rem 3.2rem;
 }
 
 h1 {
@@ -209,14 +210,12 @@ main {
   margin: 0 auto;
 }
 
-#projects h1 {
+#projects h1{
   text-align: center;
-  font-size: 4rem;
-  font-weight: 700;
-  margin-bottom: 4rem;
 }
 
 .projects--container {
+  margin-top:4rem;
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
   gap: 3.2rem;
@@ -369,4 +368,24 @@ main {
 
 .modal-close:hover {
   color: #18a87a;
+}
+footer{
+
+  -webkit-box-shadow: 0px 7px 40px -5px rgba(32, 201, 151, 1);
+  -moz-box-shadow: 0px 7px 40px -5px rgba(32, 201, 151, 1);
+  box-shadow: 0px 7px 40px -5px rgba(32, 201, 151, 1);
+  background-color: var(--background-color);
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  align-items: center;
+  gap:1.2rem;
+  padding:2rem;
+ 
+}
+.footer--icons--container{
+  display:flex;
+  justify-content: space-between;
+  width:auto;
+  gap:3.2rem;
 }
